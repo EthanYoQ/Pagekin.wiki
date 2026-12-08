@@ -9,6 +9,18 @@ Choose the step that matches your manuscript. You can compare the files and scre
 | I have a second-chapter draft | [Try the two-chapter continuity test](https://github.com/EthanYoQ/Pagekin/discussions/991). | Who holds the brass key at the end of chapter one? Find the first sentence in chapter two that conflicts with it. |
 | I need a reading copy | [Open the exported EPUB and its source files](https://ethanyq-pagekin-fiction-continuity-lab.static.hf.space/#reading-copy). | Check chapter order and the reader’s note. The sample was converted from finalized Markdown with Pandoc. |
 
+## Check a revision before finalizing
+
+Use the screenshots to identify the state of the chapter before moving on.
+
+| What you see | What to do next |
+| --- | --- |
+| A review finding marked unverified | Open the source sentence and check the claim against your story notes. Choose which findings to send for revision. |
+| Two versions in the comparison | Accept or keep text paragraph by paragraph. Recheck details such as who carries an object, where the scene starts and what each character knows. |
+| A merged revision awaiting finalization | Read the merged chapter once more, then decide whether to finalize it. The examples end before that final click. |
+
+[Compare the original and revised English chapters](https://www.orz.md/en/ai-novel-writer/chapter-continuity/#comparison) or [check the original Chinese review and merge screenshots](https://github.com/EthanYoQ/Pagekin/discussions/531).
+
 ## 用中文开始
 
 - 从空白章开始，可以[复制首章蓝图并对照实录](https://github.com/EthanYoQ/Pagekin/discussions/534)。先写清本章目标、人物行动和行动的结果。
