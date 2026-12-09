@@ -26,3 +26,6 @@ Use the screenshots to identify the state of the chapter before moving on.
 - 从空白章开始，可以[复制首章蓝图并对照实录](https://github.com/EthanYoQ/Pagekin/discussions/534)。先写清本章目标、人物行动和行动的结果。
 - 已经有正文，可以[看一次审稿意见的取舍和合并](https://github.com/EthanYoQ/Pagekin/discussions/531)。一条意见对应哪句原文？决定采纳后，再比较修改前后的段落。
 - 要实际安装，打开[当前 Windows 和 macOS 发行页](https://github.com/EthanYoQ/Pagekin/releases/latest)。遇到问题时，请在[问答区](https://github.com/EthanYoQ/Pagekin/discussions/categories/q-a)写明系统、版本和最短复现步骤。
+## Fix a model connection
+
+Use the [model connection recovery guide](Recover-a-model-connection) to identify the protocol and check which profile a writing or retrieval step uses. The guide covers the new Responses option in 1.5.5 and an Ollama endpoint on the same computer.
