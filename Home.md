@@ -2,6 +2,8 @@
 
 Choose the step that matches your manuscript. You can compare the files and screenshots before installing Pagekin or connecting a model.
 
+Use the [manuscript preparation guide](Prepare-a-manuscript) to combine chapter files, check where a model sends draft text, or prepare separate reader and private notes. 中文也可从这里进入三个工具。
+
 | Starting point | What to try | What to check |
 | --- | --- | --- |
 | I have a Word draft | [Download the two Word and TXT pairs](https://github.com/EthanYoQ/Pagekin/tree/master/docs/examples/grayglass-import). Open the plain-text copies in the import preview of a practice book. | The numbered copy lists *The Ferry Receipt* and *Locker Nine* separately. The title-only copy shows one chapter. Check the preview before confirming. |
