@@ -29,3 +29,7 @@ Use the screenshots to identify the state of the chapter before moving on.
 ## Fix a model connection
 
 Use the [model connection recovery guide](Recover-a-model-connection) to identify the protocol and check which profile a writing or retrieval step uses. The guide covers the new Responses option in 1.5.5 and an Ollama endpoint on the same computer.
+
+## 日本語で使い始める
+
+[日本語の画面で小説を書き始める手順](Japanese-quick-start)。Windows 版 1.5.5 の実際の画面と、短い練習用の場面があります。
