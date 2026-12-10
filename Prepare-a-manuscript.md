@@ -25,3 +25,8 @@ Choose a check for the stage you are working on. Each script includes a small pr
 - [试读材料整理器](https://www.orz.md/ai-novel-writer/beta-reader-packet/?utm_source=github&utm_medium=wiki&utm_campaign=author_tools)。分别下载读者材料和私有笔记，发送前打开读者版检查内容。
 
 [Get Pagekin for Windows or macOS](https://github.com/EthanYoQ/Pagekin/releases/latest) · [Windows 和 macOS 下载](https://github.com/EthanYoQ/Pagekin/releases/latest)
+## Work in the editor you already use
+
+- **Test a narrative choice.** [Play The Last Crossing](https://ethanyoq.github.io/the-last-crossing/). Try saving the manifest, then try taking the rope. At the inquiry, name one fact Mara can support in each version. Both endings link to editable Twine passages.
+- **Rearrange a chapter or test a witness.** The [fiction author field kit](https://github.com/EthanYoQ/Pagekin/tree/136f14a/docs/examples/author-field-kit) includes a four-chapter Scrivener outline, a six-note Obsidian evidence vault and an editable floor plan.
+- **Prepare a reader or production copy.** In the same kit, use a Fountain scene for a table read, the Colab notebook for dialogue attribution, or the line-numbered print proof for copyedits. Serial writers can test a missed release against an eight-week backlog. Series writers can rehearse facts with source citations in Anki.
