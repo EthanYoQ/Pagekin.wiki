@@ -2,6 +2,8 @@
 
 Choose the step that matches your manuscript. You can compare the files and screenshots before installing Pagekin or connecting a model.
 
+[Does the ending explain the clue? Try the red scarf test](Red-scarf-test) · [伏笔真的回收了吗？用红围巾试一次](Red-scarf-test#中文练习)
+
 Use the [manuscript preparation guide](Prepare-a-manuscript) to combine chapter files, check where a model sends draft text, or prepare separate reader and private notes. 中文也可从这里进入三个工具。
 
 | Starting point | What to try | What to check |
