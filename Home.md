@@ -1,5 +1,7 @@
 ## Try Pagekin with a practice book
 
+[想自己写正文？先看手里的章节处于哪一步](Write-your-own-chapter) · [Where can I edit my own prose?](Write-your-own-chapter#english)
+
 Choose the step that matches your manuscript. You can compare the files and screenshots before installing Pagekin or connecting a model.
 
 [Does the ending explain the clue? Try the red scarf test](Red-scarf-test) · [伏笔真的回收了吗？用红围巾试一次](Red-scarf-test#中文练习)
