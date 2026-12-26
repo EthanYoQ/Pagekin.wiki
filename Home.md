@@ -1,3 +1,16 @@
+## Where to start with Pagekin
+
+Pagekin is an open-source desktop app for writing novels. [Download the app](https://github.com/EthanYoQ/Pagekin/releases/latest) or pick the problem you are trying to solve.
+
+| What happened? | Start here |
+| --- | --- |
+| A character knows a secret too early | [Check when their state changed](Character-state) |
+| The model will not connect | [Check the provider and model](Recover-a-model-connection) |
+| I am moving a book to another computer | [Back up before upgrading](https://github.com/EthanYoQ/Pagekin/discussions/1342) |
+| A Word draft opens as a single chapter | [Check chapter headings](https://github.com/EthanYoQ/Pagekin/discussions/997) |
+
+**书童中文入口**　[下载安装](https://github.com/EthanYoQ/Pagekin/releases/latest) · [人物出场冲突](Character-state#中文) · [连接模型](Recover-a-model-connection) · [换机备份](https://github.com/EthanYoQ/Pagekin/discussions/1342)
+
 ## Try Pagekin with a practice book
 
 [想自己写正文？先看手里的章节处于哪一步](Write-your-own-chapter) · [Where can I edit my own prose?](Write-your-own-chapter#english)
@@ -13,7 +26,7 @@ Use the [manuscript preparation guide](Prepare-a-manuscript) to combine chapter 
 | I have a Word draft | [Download the two Word and TXT pairs](https://github.com/EthanYoQ/Pagekin/tree/master/docs/examples/grayglass-import). Open the plain-text copies in the import preview of a practice book. | The numbered copy lists *The Ferry Receipt* and *Locker Nine* separately. The title-only copy shows one chapter. Check the preview before confirming. |
 | I have an outline | [Watch the English Grayglass recording at the chapter blueprint](https://www.orz.md/en/ai-novel-writer/watch/grayglass/#at-25). | Identify Mara’s goal at the archive and the information the next chapter needs. |
 | I have a second-chapter draft | [Try the two-chapter continuity test](https://github.com/EthanYoQ/Pagekin/discussions/991). | Who holds the brass key at the end of chapter one? Find the first sentence in chapter two that conflicts with it. |
-| I need a reading copy | [Open the exported EPUB and its source files](https://ethanyq-pagekin-fiction-continuity-lab.static.hf.space/#reading-copy). | Check chapter order and the reader’s note. The sample was converted from finalized Markdown with Pandoc. |
+| I need to check an exported book | [Open the original two-chapter Grayglass text](https://github.com/EthanYoQ/Pagekin/blob/master/docs/examples/grayglass-import/numbered.txt). | Compare the chapter order and paragraph breaks with your reading copy. |
 
 ## Check a revision before finalizing
 
